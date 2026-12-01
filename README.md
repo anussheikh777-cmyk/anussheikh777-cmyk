@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi, I'm Anus Sheikh 👋
 
-<!--
-**anussheikh777-cmyk/anussheikh777-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Beginner Digital Freelancer
 
-Here are some ideas to get you started:
+I'm learning and building skills in the digital world.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My Skills & Interests
+
+- Canva Graphic Design
+- Data Entry
+- Microsoft Office
+- Digital Marketing
+- Online Research
+
+My Goal
+
+To improve my skills, work on real projects, and grow as a professional freelancer.
+
+📍 Pakistan
